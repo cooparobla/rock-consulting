@@ -147,6 +147,7 @@ for x, y, t, sz in ((270, 245, "LIVING / DINING", 11), (280, 160, "KITCHEN", 10)
     d.text(x, y, t, sz)
 d.hdim(X1, 420, 66, "6 900"); d.hdim(420, X2, 66, "5 900"); d.vdim(104, Y1, Y2, "8 800"); d.hdim(X1, X2, 500, "12 800")
 d.circ(725, 470, 20, 0.9, ACC); d.poly([(725, 446), (717, 478), (725, 470), (733, 478)], 0.9, ACC, ACC); d.text(725, 440, "N", 10, ACC)
+d.text(60, 40, "MAIN FLOOR PLAN", 13, INK, "start", ls=2.5)
 d.text(740, 40, "SCALE 1:100", 9, SOFT, "end")
 d.save("plan-floor.svg", "Sample drawing: main floor plan of a two-bedroom house")
 

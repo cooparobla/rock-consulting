@@ -106,5 +106,6 @@
 <circle cx="725" cy="470" r="20" fill="none" stroke="#a8502a" stroke-width="0.9"/>
 <polygon points="725.0,446.0 717.0,478.0 725.0,470.0 733.0,478.0" fill="#a8502a" stroke="#a8502a" stroke-width="0.9" stroke-linejoin="round"/>
 <text x="725" y="440" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.2" fill="#a8502a" text-anchor="middle">N</text>
+<text x="60" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="2.5" fill="#1f2d33" text-anchor="start">MAIN FLOOR PLAN</text>
 <text x="740" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="1.2" fill="#8a979b" text-anchor="end">SCALE 1:100</text>
 </svg>
