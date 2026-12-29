@@ -44,8 +44,14 @@ them, edit the generator and run:
 python3 tools/generate_drawings.py images
 ```
 
+## Hosting
+
+The site is set up for GitHub Pages, served from the root of the `main` branch
+(Settings → Pages → Deploy from a branch → `main`, `/ (root)`). Once that is
+enabled, every push to `main` republishes the site. The empty `.nojekyll` file
+tells GitHub to serve the files as they are.
+
 ## Before launch
 
 - Replace the placeholder contact email.
 - Confirm the business name used throughout the page.
-- Choose hosting (any static host works, e.g. GitHub Pages or Netlify).
